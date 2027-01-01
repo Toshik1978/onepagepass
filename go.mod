@@ -4,9 +4,9 @@ go 1.26
 
 require (
 	github.com/gen2brain/go-fitz v1.28.3
-	github.com/signintech/gopdf v0.38.6
+	github.com/signintech/gopdf v0.40.0
 	github.com/stretchr/testify v1.12.1
-	github.com/urfave/cli/v3 v3.14.0
+	github.com/urfave/cli/v3 v3.16.3
 )
 
 require (
